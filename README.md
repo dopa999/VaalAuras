@@ -14,7 +14,7 @@ VaalAuras tracks:
 - Flasks - See the charge levels of your Life and Mana Flasks.
 
 Sound alerts
-Assign sounds to individual abilities, Glory skills, buffs, debuffs, and flasks. You can also set sounds for low Life, low Mana, full Rage, and full Darkness. Choose built in sounds or use your own .ogg file, with a separate volume setting for each alert.
+- Assign sounds to individual abilities, Glory skills, buffs, debuffs, and flasks. You can also set sounds for low Life, low Mana, full Rage, and full Darkness. Choose built in sounds or use your own .ogg file, with a separate volume setting for each alert.
 
 VaalAuras automatically detects your abilities, charms and flasks, although you have to input cooldown of your abilities manually inside 'Skills' tab.
 
