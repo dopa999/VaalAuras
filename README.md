@@ -2,6 +2,8 @@
 
 VaalAuras is a customizable overlay for Path of Exile 2. 
 
+![VaalAuras settings](https://i.imgur.com/TIoXaLD.png)
+
 # Features
 
 VaalAuras tracks:
