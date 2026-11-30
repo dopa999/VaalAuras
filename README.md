@@ -18,14 +18,13 @@ Sound alerts
 
 VaalAuras automatically detects your abilities, charms and flasks, although you have to input cooldown of your abilities manually inside 'Skills' tab.
 
-App has 5 distinct themes, 4 of them inspired by Path of Exile 2 visual design and 1 clean, modern theme
-
 https://github.com/user-attachments/assets/c92c28bd-c197-411a-bc73-3e765c67052c
 
 The app is inspired by World of Warcraft addons so EVERY feature is fully customizable - from colors, size to text.
 
 - You can edit your layout either in app's built in Edit Mode or alternatively press CTRL + ALT + L to open an in-game layout editor. 
 - You can save, export and import themes between your characters or your friends.
+- App has 5 distinct themes, 4 of them inspired by Path of Exile 2 visual design and 1 clean, modern theme
 
 There is so much customization available to discover that writing it all here would make this already big wall of text thrice the size.
 
