@@ -31,7 +31,7 @@ You can edit your layout either in app's built in Edit Mode or alternatively pre
 
 We put enormous amounts of effort for the app to be as light on your hardware as possible, though there are limits.
 In combat with open overlay using CUDA acceleration the cost in latency is ~0.7ms CPU, ~0.6ms GPU while the app takes ~200mb of RAM and up to 500mb of VRAM.
-Test platform: 7800X3D and RTX 5060ti.
+Test platform: 7800X3D and RTX 5060Ti.
 
 ![Performance](https://i.imgur.com/enWAetj.png)
 
