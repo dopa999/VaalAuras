@@ -32,7 +32,8 @@ There is so much customization available to discover that writing it all here wo
 
 We put enormous amounts of effort for the app to be as light on your hardware as possible, though there are limits.
 In combat, with open overlay and using CUDA acceleration the cost is basically non existent. Almost every heavy task is offloaded to tensor cores.
-The app takes ~150mb of RAM and ~350mb of VRAM to run.
+
+The app takes ~150mb of RAM and ~400mb of VRAM to run. Cost may vary depending on which detection system you're using.
 
 Test platform: 7800X3D and RTX 5060Ti.
 
