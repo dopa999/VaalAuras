@@ -17,7 +17,7 @@ Assign sounds to individual abilities, Glory skills, buffs, debuffs, and flasks.
 The app is inspired by World of Warcraft addons so EVERY feature is fully customizable - from colors, size to text.
 App has 5 distinct themes, 4 of them inspired by Path of Exile 2 visual design and 1 clean, modern theme
 
-![VaalAuras overlay in Path of Exile 2](https://i.imgur.com/IMAGE_ID.png)
+![VaalAuras overlay in Path of Exile 2](https://i.imgur.com/XPZy5CD.jpeg)
 
 ## Download and install
 
