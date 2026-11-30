@@ -38,7 +38,7 @@ Test platform: 7800X3D and RTX 5060Ti.
 ## Download and install
 
 Get the installer for your platform from the [latest release](https://github.com/dopalone666/VaalAurasReleases/releases/latest).
-Optionally, go to [VaalAuras Website](https://vaalauras.com) and click on download
+Optionally, go to [VaalAuras Website](https://vaalauras.com) and click on download.
 
 ## Size
 
