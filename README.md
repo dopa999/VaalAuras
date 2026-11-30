@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/db04adf2-8651-4d53-be5c-335b978a0c00
+
 # VaalAuras
 
 VaalAuras is a customizable overlay for Path of Exile 2. 
