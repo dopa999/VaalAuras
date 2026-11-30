@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/db04adf2-8651-4d53-be5c-335b978a0c00
-
 # VaalAuras
 
 VaalAuras is a customizable overlay for Path of Exile 2. 
@@ -24,7 +20,7 @@ VaalAuras automatically detects your abilities, charms and flasks, although you 
 
 App has 5 distinct themes, 4 of them inspired by Path of Exile 2 visual design and 1 clean, modern theme
 
-![VaalAuras overlay in Path of Exile 2](https://i.imgur.com/XPZy5CD.jpeg)
+https://github.com/user-attachments/assets/c92c28bd-c197-411a-bc73-3e765c67052c
 
 The app is inspired by World of Warcraft addons so EVERY feature is fully customizable - from colors, size to text.
 You can edit your layout either in app's built in Edit Mode or alternatively press CTRL + ALT + L to open an in-game layout editor. You can save, export and import themes between your characters or your friends.
