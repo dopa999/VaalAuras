@@ -16,10 +16,11 @@ VaalAuras tracks:
 Sound alerts
 Assign sounds to individual abilities, Glory skills, buffs, debuffs, and flasks. You can also set sounds for low Life, low Mana, full Rage, and full Darkness. Choose built in sounds or use your own .ogg file, with a separate volume setting for each alert.
 
+VaalAuras automatically detects your abilities, charms and flasks, although you have to input cooldown of your abilities manually inside 'Skills' tab.
+
 App has 5 distinct themes, 4 of them inspired by Path of Exile 2 visual design and 1 clean, modern theme
 
 ![VaalAuras overlay in Path of Exile 2](https://i.imgur.com/XPZy5CD.jpeg)
-
 
 The app is inspired by World of Warcraft addons so EVERY feature is fully customizable - from colors, size to text.
 You can edit your layout either in app's built in Edit Mode or alternatively press CTRL + ALT + L to open an in-game layout editor. Both are extremely precise.
