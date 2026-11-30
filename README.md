@@ -4,6 +4,16 @@ VaalAuras is a customizable overlay for Path of Exile 2.
 
 ![VaalAuras](https://i.imgur.com/QNJpRvk.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/GQVy8uUBW)
+[![Twitch](https://img.shields.io/badge/Twitch-Follow-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/icddsayaka)
+[![Patreon](https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/SayakaNyokota)
+
+<p align="center">
+  <a href="https://discord.gg/GQVy8uUBW"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="https://twitch.tv/icddsayaka"><img src="https://img.shields.io/badge/Twitch-Follow-9146FF?style=for-the-badge&logo=twitch&logoColor=white"></a>
+  <a href="https://patreon.com/SayakaNyokota"><img src="https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white"></a>
+</p>
+
 # Features
 
 VaalAuras tracks:
@@ -75,7 +85,3 @@ If there is a newer version you will receive a notification in app itself, alter
 ## Guides and more info
 
 Visit [vaalauras.com](https://vaalauras.com) for setup guides, configuration help, and more information.
-
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/GQVy8uUBW)
-[![Twitch](https://img.shields.io/badge/Twitch-Follow-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/icddsayaka)
-[![Patreon](https://img.shields.io/badge/Patreon-Support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/SayakaNyokota)
