@@ -62,6 +62,10 @@ DirectML/ROCM takes half of that so ~2.5GB.
 
 3. Follow the installer prompts, then open **VaalAuras** from your application menu.
 
+## Updating VaalAuras
+
+If there is a newer version you will receive a notification in app itself, alternatively you can click on 'Check for updates' to do it manually.
+
 ## Guides and more info
 
 Visit [vaalauras.com](https://vaalauras.com) for setup guides, configuration help, and more information.
