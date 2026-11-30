@@ -7,11 +7,11 @@ VaalAuras is a customizable overlay for Path of Exile 2.
 # Features
 
 VaalAuras tracks:
-- Resources - Track Life, Mana, Energy Shield, Ward, Spirit, Rage, and Darkness. Set up visual alerts for low Life or Mana and full Rage or Darkness. The overlay also displays Life and Mana overflow when they go above their normal maximum.
+- Resources - Track Life, Mana, Energy Shield, Ward, Spirit, Rage, and Darkness. Set up visual alerts for low Life or Mana and full Rage or Darkness. The overlay also supports Life and Mana overflow.
 - Ability cooldowns and Glory - See how long until a tracked ability is ready. Set its icon to glow when the cooldown ends or when a tracked Glory skill reaches 100% Glory.
 - Buffs and debuffs - See which tracked effects are active on your character. Set specific buffs or debuffs to glow when you gain them.
 - Charms - See which charms are equipped and their current charge counts.
-- Flasks - See the charge levels of your Life and Mana Flasks and get a sound alert when either one refills completely.
+- Flasks - See the charge levels of your Life and Mana Flasks.
 
 Sound alerts
 Assign sounds to individual abilities, Glory skills, buffs, debuffs, and flasks. You can also set sounds for low Life, low Mana, full Rage, and full Darkness. Choose built in sounds or use your own .ogg file, with a separate volume setting for each alert.
