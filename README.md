@@ -2,7 +2,7 @@
 
 VaalAuras is a customizable overlay for Path of Exile 2. 
 
-https://github.com/user-attachments/assets/c3185c09-bc86-41fe-b7b0-4998fac4204e
+![VaalAuras](https://i.imgur.com/QNJpRvk.png)
 
 # Features
 
@@ -26,7 +26,7 @@ The app is inspired by World of Warcraft addons so EVERY feature is fully custom
 You can edit your layout either in app's built in Edit Mode or alternatively press CTRL + ALT + L to open an in-game layout editor. You can save, export and import themes between your characters or your friends.
 There is so much customization available to discover that writing it all here would make this already big wall of text thrice the size.
 
-![Unlock layout mode](https://i.imgur.com/EoeJjPB.png)
+https://github.com/user-attachments/assets/c3185c09-bc86-41fe-b7b0-4998fac4204e
 
 # Performance
 
