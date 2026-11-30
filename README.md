@@ -31,7 +31,9 @@ There is so much customization available to discover that writing it all here wo
 # Performance
 
 We put enormous amounts of effort for the app to be as light on your hardware as possible, though there are limits.
-In combat with open overlay using CUDA acceleration the cost in latency is ~0.7ms CPU, ~0.6ms GPU while the app takes ~200mb of RAM and up to 500mb of VRAM.
+In combat, with open overlay and using CUDA acceleration the cost is basically non existent. Almost every heavy task is offloaded to tensor cores.
+The app takes ~150mb of RAM and ~350mb of VRAM to run.
+
 Test platform: 7800X3D and RTX 5060Ti.
 
 ![Performance](https://i.imgur.com/enWAetj.png)
