@@ -23,7 +23,7 @@ App has 5 distinct themes, 4 of them inspired by Path of Exile 2 visual design a
 ![VaalAuras overlay in Path of Exile 2](https://i.imgur.com/XPZy5CD.jpeg)
 
 The app is inspired by World of Warcraft addons so EVERY feature is fully customizable - from colors, size to text.
-You can edit your layout either in app's built in Edit Mode or alternatively press CTRL + ALT + L to open an in-game layout editor. Both are extremely precise.
+You can edit your layout either in app's built in Edit Mode or alternatively press CTRL + ALT + L to open an in-game layout editor. You can save, export and import themes between your characters or your friends.
 
 ![Unlock layout mode](https://i.imgur.com/EoeJjPB.png)
 
