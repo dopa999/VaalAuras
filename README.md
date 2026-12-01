@@ -41,7 +41,9 @@ In combat, with open overlay and using CUDA acceleration the cost is basically n
 
 The app takes ~150mb of RAM and ~400mb of VRAM to run. Cost may vary depending on which detection system you're using.
 
-Test platform: 7800X3D and RTX 5060Ti.
+Test platforms:
+7800X3D + RTX 5060Ti
+9850X3D + RTX 5070
 
 ![Performance](https://i.imgur.com/enWAetj.png)
 
