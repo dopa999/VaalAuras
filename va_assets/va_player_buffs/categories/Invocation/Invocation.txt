@@ -1,0 +1,5 @@
+Barrier_Invocation
+Elemental_Invocation
+Feral_Invocation
+Reapers_Invocation
+Spellslinger

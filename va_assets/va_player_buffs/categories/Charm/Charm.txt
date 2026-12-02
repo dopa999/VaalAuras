@@ -1,0 +1,13 @@
+Amethyst_Charm
+Antidote_Charm
+Cleansing_Charm
+Dousing_Charm
+Golden_Charm
+Grounding_Charm
+Ruby_Charm
+Sapphire_Charm
+Silver_Charm
+Staunching_Charm
+Stone_Charm
+Thawing_Charm
+Topaz_Charm

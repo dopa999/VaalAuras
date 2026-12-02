@@ -1,0 +1,15 @@
+Alchemists_Boon
+Blasphemy
+Defiance_Banner
+Discipline
+Dread_Banner
+Fulmination
+Heart_of_Ice
+Impurity
+Malice
+Overwhelming_Presence
+Purity_of_Fire
+Purity_of_Ice
+Purity_of_Lightning
+War_Banner
+Withering_Presence

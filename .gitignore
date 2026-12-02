@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/poebars/
+/poe2_barsWORKING.py
+/va_barsWORKING.py
+/va_source/va_barsWORKING.py
+/va_source/tests/
+/poe_bars_settings.json
+/va_settings.json
+installer/*/bin/
+installer/*/obj/

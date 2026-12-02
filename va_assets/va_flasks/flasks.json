@@ -1,0 +1,146 @@
+[
+  {
+    "name": "Lesser Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_01.webp"
+  },
+  {
+    "name": "Medium Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_02.webp"
+  },
+  {
+    "name": "Greater Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_03.webp"
+  },
+  {
+    "name": "Grand Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_04.webp"
+  },
+  {
+    "name": "Giant Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_05.webp"
+  },
+  {
+    "name": "Colossal Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_06.webp"
+  },
+  {
+    "name": "Gargantuan Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_07.webp"
+  },
+  {
+    "name": "Transcendent Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_08.webp"
+  },
+  {
+    "name": "Ultimate Life Flask",
+    "kind": "life",
+    "mode": "red",
+    "icon": "flask_life_09.webp"
+  },
+  {
+    "name": "Blood of the Warrior",
+    "kind": "life",
+    "mode": "red",
+    "icon": "blood_of_the_warrior.webp"
+  },
+  {
+    "name": "Olroth's Resolve",
+    "kind": "life",
+    "mode": "silver",
+    "icon": "olroths_resolve.webp"
+  },
+  {
+    "name": "Opportunity",
+    "kind": "life",
+    "mode": "amber",
+    "icon": "opportunity.webp"
+  },
+  {
+    "name": "Lesser Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_01.webp"
+  },
+  {
+    "name": "Medium Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_02.webp"
+  },
+  {
+    "name": "Greater Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_03.webp"
+  },
+  {
+    "name": "Grand Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_04.webp"
+  },
+  {
+    "name": "Giant Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_05.webp"
+  },
+  {
+    "name": "Colossal Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_06.webp"
+  },
+  {
+    "name": "Gargantuan Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_07.webp"
+  },
+  {
+    "name": "Transcendent Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_08.webp"
+  },
+  {
+    "name": "Ultimate Mana Flask",
+    "kind": "mana",
+    "mode": "blue",
+    "icon": "flask_mana_09.webp"
+  },
+  {
+    "name": "Lavianga's Spirits",
+    "kind": "mana",
+    "mode": "cyan",
+    "icon": "laviangas_spirits.webp"
+  },
+  {
+    "name": "Melting Maelstrom",
+    "kind": "mana",
+    "mode": "purple",
+    "icon": "melting_maelstrom.webp"
+  },
+  {
+    "name": "Uhtred's Chalice",
+    "kind": "mana",
+    "mode": "cyan",
+    "icon": "uhtreds_chalice.webp"
+  }
+]
