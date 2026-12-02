@@ -90,7 +90,6 @@ class _DebuffState:
         seconds = observation.duration_seconds
         if seconds is not None:
             latest = now + seconds / self.countdown_rate
-            earliest = now + max(0, seconds - 0.99) / self.countdown_rate
             if (
                 self.deadline is None
                 or self.last_seconds is None
@@ -98,9 +97,9 @@ class _DebuffState:
             ):
                 self.deadline = latest
                 self.starting_seconds = max(1, seconds)
-            else:
-                # Integer HUD reads bound the countdown without resetting its progress.
-                self.deadline = min(latest, max(self.deadline, earliest))
+            elif seconds < self.last_seconds:
+                # A lower badge can shorten the timer. Only a higher badge can extend it.
+                self.deadline = min(self.deadline, latest)
             self.last_seconds = seconds
         elif not observation.timer_visible:
             self.deadline = None
