@@ -37,7 +37,8 @@ https://github.com/user-attachments/assets/c3185c09-bc86-41fe-b7b0-4998fac4204e
 # Performance
 
 We put enormous amounts of effort for the app to be as light on your hardware as possible, though there are limits.
-In combat, with open overlay and using CUDA acceleration the cost is basically non existent. Almost every heavy task is offloaded to tensor cores.
+In combat, with open overlay and using CUDA acceleration as an example, the cost is basically non existent. Almost every heavy task is offloaded to tensor cores of your GPU.
+Performance graph for GPU displays the load on these cores, not your actual CUDA cores.
 
 The app takes ~150mb of RAM and ~400mb of VRAM to run. Cost may vary depending on which detection system you're using.
 
