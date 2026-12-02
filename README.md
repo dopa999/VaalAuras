@@ -1,6 +1,6 @@
 # VaalAuras
 
-VaalAuras is a customizable overlay for Path of Exile 2. 
+VaalAuras is an independent overlay for Path of Exile 2. While tracking is active, it continuously reads the on-screen HUD to display timers and alerts. Its hotkeys control the overlay. All gameplay inputs are performed by the player. VaalAuras sends no keystrokes, mouse clicks, or gameplay commands to the game, and does not read game memory or modify the game client. VaalAuras is not affiliated with or endorsed by Grinding Gear Games.
 
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/GQVy8uUBW)
 [![Twitch](https://img.shields.io/badge/Twitch-Follow-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://twitch.tv/icddsayaka)
@@ -52,7 +52,7 @@ Test platforms:
 Get the installer for your platform from the [latest release](https://github.com/dopalone666/VaalAurasReleases/releases/latest).
 Optionally, go to [VaalAuras Website](https://vaalauras.com) and click on download.
 
-## Size
+### Size
 
 CUDA version takes ~5GB of space.
 DirectML/ROCM takes half of that so ~2.5GB.
