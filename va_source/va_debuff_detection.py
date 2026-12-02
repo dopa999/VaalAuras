@@ -381,6 +381,25 @@ def _read_badge_digits(glyphs):
     return accepted[0] if len(accepted) == 1 else None
 
 
+def _read_timer_seconds_digits(glyphs):
+    text = _read_badge_digits(glyphs)
+    if text is not None and len(text) == 2:
+        return text
+
+    # Timer seconds always have two digits, even when their strokes touch.
+    height, width = glyphs.shape
+    scores = _best_badge_digit_cuts(glyphs, (range(2, width - 1), (width,)), 76, height)
+    if not scores:
+        return None
+    digits = []
+    for row in scores:
+        best, other = np.argsort(row)[:2]
+        if row[best] > 0.16 or row[other] - row[best] < 0.08:
+            return None
+        digits.append(str(best))
+    return "".join(digits)
+
+
 def _badge_digits_support(glyphs, text):
     # Agreement between OCR passes is insufficient if both misread the
     # same digit. Check the shape of every digit the OCR returned.
@@ -1174,7 +1193,8 @@ class DebuffDetector:
                         continue
             timer = _timer_parts(badge, scale) if kind not in _VALUE_KINDS else None
             if timer is not None:
-                minutes, seconds = map(_read_badge_digits, timer)
+                minutes = _read_badge_digits(timer[0])
+                seconds = _read_timer_seconds_digits(timer[1])
                 duration = _timer_seconds(minutes, seconds)
                 if duration is not None:
                     values[key] = (duration, None, None)
